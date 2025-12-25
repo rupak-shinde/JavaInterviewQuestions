@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ReverseNumber {
+public class ReverseNumber_02 {
     static void main() {
         Scanner scanner=new Scanner(System.in);
         System.out.println("Enter a Number");
@@ -8,6 +8,7 @@ public class ReverseNumber {
         int num = scanner.nextInt(); // 1234
 
 //        // 1. Using Algorithum
+        // int rev = 0;
 //        while (num!=0){
 //            rev=rev*10+num%10;
 //            num=num/10;
